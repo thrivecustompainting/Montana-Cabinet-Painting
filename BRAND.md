@@ -58,13 +58,14 @@ This is a starter logo. If a designer makes a final one, keep these colors and f
 |---|---|---|
 | Display | Fraunces 600 | 48 / 1.05 |
 | H2 | Fraunces 600 | 32 / 1.2 |
-| H3 | Fraunces 600 | 22 / 1.3 |
+| H3 | Fraunces 600 | 24 / 1.3 |
 | Body | Inter 400 | 17 / 1.6 |
 | Small | Inter 400 | 14 / 1.5 |
 | Label | Inter 600, caps, +0.12em | 12 |
 
 ## 6. UI elements
-- **Contact actions, always in this order:** Text (primary, forest fill) → Call → Email (forest outline). Texting is the primary action because customers can send photos.
+- **Contact actions, always in this order:** Text → Call → Email. Texting is the primary action because customers can send photos.
+- **Primary button color:** brass fill with charcoal text on dark (forest) backgrounds; forest fill with cream text on light (cream) backgrounds. Secondary buttons are outlines in the opposite color. The primary label is always "Text for a free estimate".
 - **Buttons:** 4 px corners, Inter SemiBold, at least 44 px tall.
 - **Badges:** brass outline pill with a brass icon, used for credentials and promises ("New doors & drawer fronts", "Done in ~5 days"). At most two per section.
 - **Corners and lines:** small corners (4–6 px), like millwork. Use thin warm-gray rules (`#DDD3C1`) instead of heavy shadows.
