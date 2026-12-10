@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-10T23:35:06.253Z",
+        "reason": "All flagged wrappers are full-bleed sections or padded tables verified in screenshots; text is inset by section padding"
+      }
+    ]
+  }
+}
