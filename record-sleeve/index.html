@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montana Cabinet Painting Team · Cabinet painting in Missoula &amp; the Bitterroot</title>
+<meta name="description" content="Montana Cabinet Painting Team paints kitchen cabinets in Missoula, the Bitterroot and nearby towns. Cabinets are all we do, and the owner is on every job. Call, text or email for a quote.">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/compare.css">
+<style>
+:root{
+  --orange:#e8621c; --cobalt:#1d4c9c; --pine:#1c6646; --mustard:#efb021; --ink:#111111; --paper:#f6f2ea; --brick:#b8321f;
+  --type:"Libre Franklin",system-ui,sans-serif;
+  --ba-line:var(--paper); --ba-knob:var(--ink); --ba-knob-ink:var(--paper); --ba-focus:var(--paper);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--ink) var(--paper)}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 1.0625rem/1.6 var(--type);-webkit-font-smoothing:antialiased}
+::selection{background:var(--ink);color:var(--mustard)}
+a{color:inherit;text-underline-offset:.22em}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{width:min(100% - 2.5rem, 84rem);margin-inline:auto}
+.caps{font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:.86}
+.small-caps{font:600 .8125rem/1.2 var(--type);letter-spacing:.14em;text-transform:uppercase}
+
+/* Duotone: the before half is printed in ink on the band color */
+.duo{background:var(--band,var(--orange))}
+.duo .ba-before{filter:grayscale(1) contrast(1.25) brightness(1.05);mix-blend-mode:multiply}
+.duo .ba-tag{background:var(--ink);color:var(--paper)}
+.duo .ba-sample{background:var(--paper);color:var(--ink)}
+
+/* Hero: the sleeve */
+.sleeve{--band:var(--orange);position:relative;background:var(--band);color:var(--ink);min-height:min(100svh,58rem);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);overflow:hidden}
+.sleeve .crop{position:relative;grid-row:1/3}
+.sleeve .crop .ba{position:absolute;inset:0 0 18% 0;aspect-ratio:auto}
+.sleeve .side{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:1.5rem clamp(1.25rem,3.5vw,3.5rem) clamp(2rem,4vw,3.5rem) clamp(1.5rem,3vw,3rem);gap:2rem}
+.sleeve .meta{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.sleeve .meta a{font-weight:700;text-decoration:none;white-space:nowrap}
+.sleeve .meta a:hover{text-decoration:underline}
+.sleeve h1{margin:0;font-size:clamp(3.4rem,7.6vw,7.25rem);transform:rotate(-7deg);transform-origin:left center;margin-left:clamp(-9rem,-8vw,-3rem);text-wrap:balance}
+.sleeve h1 span{display:block}
+.sleeve h1 .alt{color:var(--paper)}
+.sleeve .tag-line{font:400 clamp(1.15rem,1.8vw,1.4rem)/1.45 var(--type);max-width:28rem;margin:0}
+.sleeve .tag-line b{font-weight:800}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:1.5rem;background:var(--ink);color:var(--paper);text-decoration:none;font:800 1.1875rem/1 var(--type);padding:1.15rem 1.4rem;min-width:min(100%,22rem);transition:background .2s ease-out,color .2s ease-out}
+.cta svg{width:1.4rem;height:1.4rem;transition:transform .2s ease-out}
+.cta:hover{background:var(--paper);color:var(--ink)}
+.cta:hover svg{transform:translateX(4px)}
+.under{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center}
+.under a{font-weight:700}
+.sleeve .foot{grid-column:1;align-self:end;padding:0 clamp(1.25rem,3vw,3rem) clamp(1.5rem,3vw,2.5rem);display:flex;gap:2rem;flex-wrap:wrap}
+.sleeve .foot span{font-weight:700}
+
+/* The work: one band that recolors per kitchen */
+.work{--band:var(--cobalt);background:var(--band);transition:background-color .6s cubic-bezier(.2,.8,.2,1);color:var(--paper);padding-block:clamp(4rem,8vw,7rem)}
+.work[data-ink="dark"]{color:var(--ink)}
+.work .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.work h2,.owner h2,.how h2,.towns h2,.close h2{margin:0 0 1.5rem;font-size:clamp(2.8rem,6vw,5.5rem)}
+.tracks{list-style:none;margin:0;padding:0;border-top:2px solid currentColor}
+.tracks button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:2.5rem 1fr auto;align-items:baseline;gap:.75rem;width:100%;padding:1rem .75rem;border-bottom:2px solid currentColor;font:800 clamp(1.35rem,2.4vw,1.9rem)/1 var(--type);text-transform:uppercase;letter-spacing:-.02em;transition:background .25s ease-out,color .25s ease-out}
+.tracks button .n{font:600 .9375rem/1 var(--type);letter-spacing:.06em}
+.tracks button .r{font:600 .8125rem/1 var(--type);letter-spacing:.12em;opacity:.8}
+.tracks button:hover{background:rgb(0 0 0 / .14)}
+.tracks button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.tracks button:focus-visible{outline:3px solid currentColor;outline-offset:-6px}
+.work .photo{position:relative}
+.work .photo .ba{aspect-ratio:4/3}
+.work .note{margin:1rem 0 0;font-size:.9375rem}
+
+/* Owner */
+.owner{background:var(--paper);color:var(--ink);padding-block:clamp(4rem,9vw,8rem)}
+.owner .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:end}
+.owner h2{font-size:clamp(3rem,7.5vw,7rem);transform:rotate(-3deg);transform-origin:left bottom}
+.owner h2 .o{color:var(--orange)}
+.owner p{margin:0 0 1rem;font-size:1.1875rem;max-width:32rem}
+
+/* How */
+.how{background:var(--mustard);color:var(--ink);padding-block:clamp(4rem,8vw,7rem)}
+.how .head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.how .head p{margin:0;max-width:26rem;font-size:1.125rem}
+.how ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2rem,5vw,5rem);counter-reset:t}
+.how li{counter-increment:t;display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.25rem 0;border-top:2px solid var(--ink)}
+.how li::before{content:counter(t);font:900 2.25rem/1 var(--type)}
+.how h3{margin:0 0 .25rem;font:800 1.25rem/1.2 var(--type);text-transform:uppercase;letter-spacing:-.01em}
+.how p{margin:0}
+
+/* Towns */
+.towns{background:var(--pine);color:var(--paper);padding-block:clamp(4rem,8vw,7rem)}
+.towns ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.15em .5em;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:1}
+.towns li{font-size:clamp(1.6rem,3.4vw,2.9rem)}
+.towns li.big{font-size:clamp(2.6rem,6.5vw,5.5rem);color:var(--mustard)}
+.towns li.mid{font-size:clamp(2rem,4.6vw,3.9rem)}
+
+/* Close */
+.close{background:var(--orange);color:var(--ink);padding-block:clamp(4rem,9vw,8rem);overflow:hidden}
+.close .phone{display:block;width:fit-content;font-size:clamp(3rem,10vw,9rem);text-decoration:none;transform:rotate(-4deg);transform-origin:left center;margin:.5rem 0 2.5rem}
+.close .phone:hover{color:var(--paper)}
+.close p{max-width:34rem;font-size:1.1875rem;margin:0 0 2rem}
+footer{background:var(--ink);color:var(--paper);padding:1.75rem 0 2.5rem;font-size:.875rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+@media (max-width:900px){
+  .sleeve{grid-template-columns:minmax(0,1fr);min-height:0}
+  .sleeve .crop{grid-row:auto;height:62vw;min-height:15rem}
+  .sleeve .crop .ba{inset:0}
+  .sleeve h1{margin-left:0;transform:rotate(-5deg)}
+  .sleeve .foot{grid-column:auto;padding-top:0}
+  .work .grid,.owner .grid{grid-template-columns:minmax(0,1fr)}
+  .how ol{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="sleeve" aria-labelledby="h">
+    <div class="crop">
+      <div class="ba duo" data-before="../assets/photos/job-1-before.jpg" data-after="../assets/photos/job-1-after.jpg" data-alt="white shaker kitchen cabinets with stainless range" data-start="58" data-intro data-sample></div>
+    </div>
+    <div class="side">
+      <div class="meta">
+        <span class="small-caps">Kitchen cabinet painting · Western Montana</span>
+        <a href="tel:+14065550142">(406) 555-0142</a>
+      </div>
+      <h1 class="caps" id="h"><span>Montana</span><span class="alt">Cabinet</span><span>Painting</span><span class="alt">Team</span></h1>
+      <div>
+        <p class="tag-line"><b>Cabinets. Only cabinets.</b> Painted right in your home, with the owner on every job, from Polson to Hamilton.</p>
+        <div class="under" style="margin-top:1.5rem">
+          <a class="cta" href="tel:+14065550142">Call or text for a quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+          <a href="mailto:hello@example.com">Email instead</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot small-caps"><span>Drag the photo: before in ink, after in color</span></div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="wrap grid">
+      <div>
+        <h2 class="caps" id="work-h">The kitchens</h2>
+        <ul class="tracks">
+          <li><button type="button" data-job="2" data-band="#1d4c9c" data-ink="light" aria-pressed="true"><span class="n">01</span>Missoula<span class="r">Sample</span></button></li>
+          <li><button type="button" data-job="3" data-band="#b8321f" data-ink="light" aria-pressed="false"><span class="n">02</span>Stevensville<span class="r">Sample</span></button></li>
+          <li><button type="button" data-job="4" data-band="#1c6646" data-ink="light" aria-pressed="false"><span class="n">03</span>Lolo<span class="r">Sample</span></button></li>
+          <li><button type="button" data-job="5" data-band="#efb021" data-ink="dark" aria-pressed="false"><span class="n">04</span>Frenchtown<span class="r">Sample</span></button></li>
+          <li><button type="button" data-job="6" data-band="#e8621c" data-ink="dark" aria-pressed="false"><span class="n">05</span>Hamilton<span class="r">Sample</span></button></li>
+        </ul>
+      </div>
+      <div class="photo">
+        <div class="ba duo" id="viewer" data-before="../assets/photos/job-2-before.jpg" data-after="../assets/photos/job-2-after.jpg" data-alt="white kitchen with island and pendant lights" data-start="50" data-sample></div>
+        <p class="note">Pick a kitchen, then drag across the photo. Before is printed in ink; after shows the real color.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="owner" aria-labelledby="owner-h">
+    <div class="wrap grid">
+      <h2 class="caps" id="owner-h">The <span class="o">owner</span> is on every job.</h2>
+      <div>
+        <p>You won't hand your kitchen to a crew you've never met. The same person who walks through your kitchen and gives you the quote is there while your cabinets get painted.</p>
+        <p>We don't paint walls or siding. Kitchen cabinets are the whole job.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="caps" id="how-h" style="margin:0">How a job goes</h2>
+        <p>All of it happens in your home, in this order.</p>
+      </div>
+      <ol>
+        <li><div><h3>Walk-through and quote</h3><p>We look at your cabinets in person, talk color and finish, and give you a price.</p></div></li>
+        <li><div><h3>Protect the kitchen</h3><p>Counters, floors, appliances and walls get covered and masked before work starts.</p></div></li>
+        <li><div><h3>Clean and degrease</h3><p>Years of cooking leave grease on cabinets. It all comes off, or paint won't hold.</p></div></li>
+        <li><div><h3>Sand and prime</h3><p>Surfaces are scuffed and primed so the paint bonds to the old finish.</p></div></li>
+        <li><div><h3>Paint</h3><p>Finish coats go on doors, drawer fronts and cabinet boxes.</p></div></li>
+        <li><div><h3>Back together</h3><p>Doors and hardware go back on, the covering comes off, and we walk through it with you.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="towns" aria-labelledby="towns-h">
+    <div class="wrap">
+      <h2 class="caps" id="towns-h" style="font-size:clamp(1.25rem,2vw,1.5rem);letter-spacing:.12em;font-weight:600;margin-bottom:1.25rem">Where we paint</h2>
+      <ul>
+        <li class="big">Missoula</li><li>Ninemile</li><li class="mid">Frenchtown</li><li>Arlee</li><li class="mid">Polson</li><li>Clinton</li><li>Drummond</li><li class="mid">Lolo</li><li>Florence</li><li class="big">Stevensville</li><li>Victor</li><li class="mid">Hamilton</li><li>Superior</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="close" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 class="caps small-caps" id="contact-h" style="font-size:1rem;letter-spacing:.14em">Call or text</h2>
+      <a class="phone caps" href="tel:+14065550142">(406) 555-0142</a>
+      <p>Text a few photos of your kitchen and tell us what you have in mind. Prefer email? <a href="mailto:hello@example.com"><b>hello@example.com</b></a></p>
+      <a class="cta" href="sms:+14065550142">Text us your kitchen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Montana Cabinet Painting Team · Western Montana</span>
+    <span>Cabinet painting, done in your home.</span>
+  </div>
+</footer>
+<script src="../assets/compare.js"></script>
+<script>
+(() => {
+  const work = document.querySelector('.work');
+  const v = document.getElementById('viewer');
+  const alts = { 2: 'white kitchen with island and pendant lights', 3: 'white cabinets with marble backsplash', 4: 'bright kitchen with large island', 5: 'white kitchen cabinets around a window', 6: 'white kitchen with wood island and stools' };
+  document.querySelectorAll('.tracks button').forEach((b) => {
+    b.addEventListener('click', () => {
+      const n = b.dataset.job;
+      document.querySelectorAll('.tracks button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+      work.style.setProperty('--band', b.dataset.band);
+      work.dataset.ink = b.dataset.ink;
+      v.querySelector('.ba-before').src = `../assets/photos/job-${n}-before.jpg`;
+      v.querySelector('.ba-after').src = `../assets/photos/job-${n}-after.jpg`;
+      v.querySelector('.ba-before').alt = 'Before: ' + alts[n];
+      v.querySelector('.ba-after').alt = 'After: ' + alts[n];
+      v.querySelector('.ba-range').setAttribute('aria-label', 'Compare before and after: ' + alts[n]);
+    });
+  });
+})();
+</script>
+</body>
+</html>

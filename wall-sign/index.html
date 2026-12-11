@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montana Cabinet Painting Team · Cabinet painting in Missoula &amp; the Bitterroot</title>
+<meta name="description" content="Montana Cabinet Painting Team paints kitchen cabinets in Missoula, the Bitterroot and nearby towns. Cabinets are all we do, and the owner is on every job. Call, text or email for a quote.">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/compare.css">
+<style>
+:root{
+  --spruce:#1d3a2c; --spruce-deep:#142a20; --brick:#7b2f23; --brick-deep:#5e2119;
+  --enamel:#f1e9d8; --enamel-dim:#c9c3b0; --shade:#8f3a27; --sign:#f4c430; --ink:#18140f;
+  --script:"Yellowtail",cursive; --block:"Anton",sans-serif; --body:"Archivo",system-ui,sans-serif;
+  --ba-line:var(--enamel); --ba-knob:var(--sign); --ba-knob-ink:var(--ink); --ba-focus:var(--sign);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--brick) var(--spruce-deep)}
+body{margin:0;background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:var(--sign);color:var(--ink)}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--sign);outline-offset:3px}
+img{max-width:100%}
+.wrap{width:min(100% - 2.5rem, 78rem);margin-inline:auto}
+
+/* The wall: flat spruce enamel under every panel */
+.wall{background:var(--spruce)}
+
+/* Worn-paint texture shared by every lettered headline */
+.painted{filter:url(#worn);display:block}
+
+/* Top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--spruce-deep);border-bottom:2px solid var(--brick)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
+.bar .name{font:400 1.15rem/1 var(--block);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.bar .name span{color:var(--sign)}
+.btn-call{display:inline-flex;align-items:center;gap:.6rem;background:var(--sign);color:var(--ink);font:700 1rem/1 var(--body);text-decoration:none;padding:.9rem 1.25rem;border-radius:2px;box-shadow:0 3px 0 var(--shade),0 8px 18px rgb(0 0 0 / .3);transition:transform .15s ease-out,box-shadow .15s ease-out}
+.btn-call:hover{transform:translateY(-1px);box-shadow:0 4px 0 var(--shade),0 12px 22px rgb(0 0 0 / .35)}
+.btn-call:active{transform:translateY(2px);box-shadow:0 1px 0 var(--shade),0 4px 10px rgb(0 0 0 / .3)}
+.btn-call svg{width:1.1rem;height:1.1rem;flex:none}
+.bar .btn-call{padding:.65rem 1rem;font-size:.9375rem}
+.link-quiet{color:var(--enamel);font-weight:600}
+.link-quiet:hover{color:var(--sign)}
+
+/* Hero: the wall sign */
+.hero{padding-block:clamp(2.5rem,6vw,5rem) clamp(1rem,3vw,2rem)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.sign{position:relative}
+.sign .we{font:400 clamp(2.4rem,5vw,4rem)/1 var(--script);color:var(--sign);margin:0 0 -.15em .1em;transform:rotate(-4deg);transform-origin:left bottom;display:block}
+.sign h1{margin:0;font:400 clamp(4.5rem,12.5vw,10.5rem)/.86 var(--block);letter-spacing:-.01em;text-transform:uppercase;color:var(--enamel);text-shadow:.045em .045em 0 var(--shade)}
+.sign .only{display:flex;align-items:center;gap:.8rem;margin:.6rem 0 0;font:400 clamp(1.6rem,3.2vw,2.5rem)/1 var(--script);color:var(--enamel)}
+.sign .only::before,.sign .only::after{content:"";height:2px;flex:1;background:var(--enamel-dim);max-width:5rem}
+.sign .only::before{max-width:2.2rem}
+.hero .lede{max-width:34rem;margin:1.8rem 0 0;font-size:1.1875rem;color:var(--enamel)}
+.hero .lede strong{color:var(--sign);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;margin-top:2rem}
+.actions .btn-call{font-size:1.125rem;padding:1.05rem 1.5rem}
+
+.frame{position:relative;padding:12px;background:var(--brick);box-shadow:0 18px 40px rgb(0 0 0 / .35)}
+.frame::before{content:"";position:absolute;inset:5px;border:1.5px solid rgb(241 233 216 / .55);pointer-events:none}
+.frame .ba{position:relative;z-index:1}
+.sig{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-top:.7rem;padding-inline:.25rem}
+.sig .where{font-size:.875rem;color:var(--enamel-dim)}
+.sig .hand{font:400 1.5rem/1 var(--script);color:var(--sign);white-space:nowrap}
+
+/* Section headings: lettered on the wall */
+.section{padding-block:clamp(4rem,9vw,7.5rem)}
+.h2{margin:0 0 .35em;font:400 clamp(2.6rem,6vw,4.75rem)/.92 var(--block);text-transform:uppercase;letter-spacing:0;text-shadow:.05em .05em 0 var(--shade);text-wrap:balance}
+.h2 .s{display:block;font:400 .5em/1.1 var(--script);text-transform:none;color:var(--sign);text-shadow:none;margin-bottom:.15em}
+.sub{max-width:40rem;margin:0 0 2.5rem;color:var(--enamel-dim);font-size:1.125rem}
+
+/* The work: a wall of painted panels, not equal cards */
+.jobs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(1rem,2.4vw,1.75rem)}
+.job{margin:0}
+.job:nth-child(1){grid-column:1/5;grid-row:1/3}
+.job:nth-child(2){grid-column:5/7;grid-row:1}
+.job:nth-child(3){grid-column:5/7;grid-row:2}
+.job:nth-child(4),.job:nth-child(5){grid-column:span 3}
+.job:nth-child(1){display:flex;flex-direction:column}
+.job:nth-child(1) .frame{flex:1;display:flex}
+.job:nth-child(1) .ba{aspect-ratio:auto;flex:1;min-height:18rem}
+.job .frame{padding:9px}
+.job .frame::before{inset:4px}
+.job:nth-child(even) .frame{background:var(--spruce-deep)}
+.job:nth-child(even) .frame::before{border-color:rgb(244 196 48 / .5)}
+.job figcaption{display:flex;justify-content:space-between;gap:.75rem;margin-top:.55rem;font-size:.875rem;color:var(--enamel-dim)}
+.job figcaption b{font-weight:600;color:var(--enamel)}
+
+/* Owner panel: a brick-red painted sign */
+.owner{background:var(--brick);position:relative}
+.owner::before{content:"";position:absolute;inset:14px;border:2px solid rgb(241 233 216 / .4);pointer-events:none}
+.owner-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,5vw,5rem);align-items:end}
+.owner .h2{text-shadow:.05em .05em 0 var(--brick-deep)}
+.owner .h2 .s{color:var(--enamel)}
+.owner p{max-width:36rem;font-size:1.1875rem;margin:0 0 1rem}
+.owner .signed{font:400 clamp(2rem,4vw,3rem)/1 var(--script);color:var(--sign);margin-top:1.5rem;display:block}
+.owner-list{list-style:none;margin:0;padding:0;border-top:2px solid rgb(241 233 216 / .35)}
+.owner-list li{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:baseline;padding:1.1rem 0;border-bottom:2px solid rgb(241 233 216 / .35);font-size:1.0625rem}
+.owner-list b{font:400 1.5rem/1 var(--block);text-transform:uppercase;letter-spacing:.02em;color:var(--sign);min-width:6.5rem}
+
+/* How it goes: a painted price-board list */
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2rem,5vw,5rem)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3.25rem 1fr;gap:1rem;padding:1.4rem 0;border-top:2px dashed rgb(241 233 216 / .28)}
+.steps li::before{content:counter(s);font:400 2.6rem/1 var(--block);color:var(--sign)}
+.steps h3{margin:0 0 .3rem;font:600 1.1875rem/1.3 var(--body);color:var(--enamel)}
+.steps p{margin:0;color:var(--enamel-dim)}
+
+/* Towns: lettered like a route sign */
+.towns{background:var(--spruce-deep)}
+.town-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2em .1em;font:400 clamp(1.7rem,4.2vw,3.25rem)/1.15 var(--block);text-transform:uppercase}
+.town-list li{display:inline-flex;align-items:center}
+.town-list li:not(:last-child)::after{content:"";width:.22em;height:.22em;margin:0 .38em;border-radius:50%;background:var(--sign);display:inline-block}
+.town-list li:nth-child(3n+2){color:var(--enamel-dim)}
+
+/* Close */
+.close{text-align:center}
+.close .h2{font-size:clamp(3rem,9vw,7.5rem)}
+.close .phone{display:block;margin:1.2rem auto 0;font:400 clamp(2.4rem,7vw,5rem)/1 var(--block);color:var(--sign);text-decoration:none;letter-spacing:.02em;text-shadow:.05em .05em 0 var(--shade);width:fit-content}
+.close .phone:hover{color:var(--enamel)}
+.close p{max-width:34rem;margin:1.4rem auto 0;color:var(--enamel-dim);font-size:1.125rem}
+.close .actions{justify-content:center}
+footer{padding:2rem 0 3rem;border-top:2px solid var(--brick);font-size:.875rem;color:var(--enamel-dim)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+
+@media (max-width:900px){
+  .hero-grid,.owner-grid{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:1fr}
+  .jobs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .job:nth-child(n){grid-column:auto;grid-row:auto}
+  .job:nth-child(1){grid-column:1/3}
+  .job:nth-child(1) .ba{aspect-ratio:3/2}
+}
+@media (max-width:560px){
+  .bar .name{font-size:.95rem}
+  .bar .btn-call .long{display:none}
+  .jobs{grid-template-columns:minmax(0,1fr)}
+  .job:nth-child(n){grid-column:auto}
+  .sig{flex-direction:column;gap:.3rem}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="worn" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".018 .09" numOctaves="4" seed="11" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -16 12.6" result="holes"/>
+    <feComposite in="SourceGraphic" in2="holes" operator="in"/>
+  </filter>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="name" href="#top">Montana <span>Cabinet</span> Painting Team</a>
+    <a class="btn-call" href="tel:+14065550142"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><span class="long">Call or text </span>(406) 555-0142</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wall">
+    <div class="wrap hero-grid">
+      <div class="sign">
+        <span class="we" aria-hidden="true">We paint</span>
+        <h1 class="painted"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">We paint </span>Cabinets</h1>
+        <p class="only">and only cabinets</p>
+        <p class="lede">Tired, dated kitchen cabinets painted to look new, right in your home. No tear-out, no new boxes. <strong>The owner is on every job</strong>, from Polson to Hamilton.</p>
+        <div class="actions">
+          <a class="btn-call" href="tel:+14065550142"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call or text for a quote</a>
+          <a class="link-quiet" href="sms:+14065550142">Text photos of your kitchen</a>
+        </div>
+      </div>
+      <div>
+        <div class="frame">
+          <figure class="ba" data-before="../assets/photos/job-1-before.jpg" data-after="../assets/photos/job-1-after.jpg" data-alt="white shaker kitchen cabinets with stainless range" data-start="38" data-intro data-eager data-sample></figure>
+        </div>
+        <div class="sig">
+          <span class="where">Drag across to see the fresh paint.</span>
+          <span class="hand">painted by the owner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wall" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 class="h2" id="work-h"><span class="s">fresh off the wall</span><span class="painted">Kitchens we've painted</span></h2>
+      <p class="sub">Same cabinets, same layout, a whole new kitchen. Drag across any photo to compare before and after.</p>
+      <div class="jobs">
+        <figure class="job"><div class="frame"><div class="ba" data-before="../assets/photos/job-2-before.jpg" data-after="../assets/photos/job-2-after.jpg" data-alt="white kitchen with island and pendant lights" data-sample></div></div><figcaption><b>Kitchen · Missoula</b><span>Sample</span></figcaption></figure>
+        <figure class="job"><div class="frame"><div class="ba" data-before="../assets/photos/job-3-before.jpg" data-after="../assets/photos/job-3-after.jpg" data-alt="white cabinets with marble backsplash" data-sample></div></div><figcaption><b>Kitchen · Stevensville</b><span>Sample</span></figcaption></figure>
+        <figure class="job"><div class="frame"><div class="ba" data-before="../assets/photos/job-4-before.jpg" data-after="../assets/photos/job-4-after.jpg" data-alt="bright kitchen with large island" data-sample></div></div><figcaption><b>Kitchen · Lolo</b><span>Sample</span></figcaption></figure>
+        <figure class="job"><div class="frame"><div class="ba" data-before="../assets/photos/job-5-before.jpg" data-after="../assets/photos/job-5-after.jpg" data-alt="white kitchen cabinets around a window" data-sample></div></div><figcaption><b>Kitchen · Frenchtown</b><span>Sample</span></figcaption></figure>
+        <figure class="job"><div class="frame"><div class="ba" data-before="../assets/photos/job-6-before.jpg" data-after="../assets/photos/job-6-after.jpg" data-alt="white kitchen with wood island and stools" data-sample></div></div><figcaption><b>Kitchen · Hamilton</b><span>Sample</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section owner" aria-labelledby="owner-h">
+    <div class="wrap owner-grid">
+      <div>
+        <h2 class="h2" id="owner-h"><span class="s">one name on the wall</span><span class="painted">The owner is on every job</span></h2>
+        <p>You won't hand your kitchen to a crew you've never met. The same person who walks through your kitchen and gives you the quote is there while your cabinets get painted.</p>
+        <p>Cabinets are all we do. Not walls, not siding. That focus shows in the finish.</p>
+        <span class="signed" aria-hidden="true">— the owner</span>
+      </div>
+      <ul class="owner-list">
+        <li><b>Cabinets</b><span>Kitchen cabinets are the whole job, not a side job.</span></li>
+        <li><b>In home</b><span>Everything is done right in your house, start to finish.</span></li>
+        <li><b>Local</b><span>Missoula, the Bitterroot, the Mission Valley and out to Superior and Drummond.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wall" id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 class="h2" id="how-h"><span class="s">what to expect</span><span class="painted">How a job goes</span></h2>
+      <p class="sub">Every step happens in your home. Here's the order of things, so nothing is a surprise.</p>
+      <ol class="steps">
+        <li><div><h3>Walk-through and quote</h3><p>We look at your cabinets in person, talk color and finish, and give you a price.</p></div></li>
+        <li><div><h3>Protect the kitchen</h3><p>Counters, floors, appliances and walls get covered and masked before any work starts.</p></div></li>
+        <li><div><h3>Clean and degrease</h3><p>Years of cooking leave grease on cabinets. It all comes off, or paint won't hold.</p></div></li>
+        <li><div><h3>Sand and prime</h3><p>Surfaces are scuffed and primed so the paint bonds to the old finish.</p></div></li>
+        <li><div><h3>Paint</h3><p>Finish coats go on doors, drawer fronts and cabinet boxes.</p></div></li>
+        <li><div><h3>Put back together</h3><p>Doors and hardware go back on, the covering comes off, and we walk through it with you.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section towns" aria-labelledby="towns-h">
+    <div class="wrap">
+      <h2 class="h2" id="towns-h"><span class="s">we drive to you</span><span class="painted">Painting cabinets in</span></h2>
+      <ul class="town-list">
+        <li>Missoula</li><li>Ninemile</li><li>Frenchtown</li><li>Arlee</li><li>Polson</li><li>Clinton</li><li>Drummond</li><li>Lolo</li><li>Florence</li><li>Stevensville</li><li>Victor</li><li>Hamilton</li><li>Superior</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section close wall" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 class="h2" id="contact-h"><span class="s">let's get your kitchen on the list</span><span class="painted">Call or text</span></h2>
+      <a class="phone" href="tel:+14065550142">(406) 555-0142</a>
+      <p>Send a few photos of your kitchen by text and tell us what you have in mind. Prefer email? Write to <a class="link-quiet" href="mailto:hello@example.com">hello@example.com</a>.</p>
+      <div class="actions">
+        <a class="btn-call" href="sms:+14065550142"><svg aria-hidden="true"><use href="#i-phone"/></svg>Text us your kitchen</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Montana Cabinet Painting Team · Western Montana</span>
+    <span>Cabinet painting, done in your home.</span>
+  </div>
+</footer>
+<script src="../assets/compare.js" defer></script>
+</body>
+</html>

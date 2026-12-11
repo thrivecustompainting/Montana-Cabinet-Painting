@@ -1,0 +1,13 @@
+/* Shared before/after compare slider. Each page styles the frame around it. */
+.ba{position:relative;margin:0;overflow:hidden;aspect-ratio:3/2;--pos:50%;touch-action:pan-y;isolation:isolate}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
+.ba .ba-after{clip-path:inset(0 0 0 var(--pos))}
+.ba .ba-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3}
+.ba .ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:0;z-index:2;pointer-events:none}
+.ba .ba-line::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:var(--ba-line,#fff);box-shadow:0 0 0 1px rgb(0 0 0 / .18)}
+.ba .ba-knob{position:absolute;top:50%;left:0;width:3rem;height:3rem;translate:-50% -50%;border-radius:50%;background:var(--ba-knob,#fff);color:var(--ba-knob-ink,#111);display:grid;place-items:center;box-shadow:0 4px 14px rgb(0 0 0 / .3)}
+.ba .ba-knob svg{width:1.5rem;height:1.5rem}
+.ba .ba-tag{position:absolute;bottom:.75rem;z-index:2;pointer-events:none;font-size:.8125rem;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .6rem;background:rgb(0 0 0 / .62);color:#fff;font-weight:600}
+.ba .ba-tag.b{left:.75rem}.ba .ba-tag.a{right:.75rem}
+.ba .ba-sample{position:absolute;top:.75rem;left:.75rem;z-index:2;pointer-events:none;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;padding:.35rem .6rem;background:#fff;color:#111;font-weight:700}
+.ba:has(.ba-range:focus-visible) .ba-knob{outline:3px solid var(--ba-focus,#ffd23f);outline-offset:3px}
