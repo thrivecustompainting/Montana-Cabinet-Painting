@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T00:51:12+00:00",
+  "title": "Design System: Montana Cabinet Painting Team",
+  "extensions": {
+    "colorMeta": {
+      "spruce": {
+        "role": "neutral",
+        "displayName": "Spruce Enamel",
+        "canonical": "#1d3a2c",
+        "tonalRamp": [
+          "#1f2e27",
+          "#2b5540",
+          "#3c775a",
+          "#4d9974",
+          "#66b28e",
+          "#92c9ae",
+          "#c2e0d2",
+          "#f0f5f2"
+        ]
+      },
+      "spruce-deep": {
+        "role": "neutral",
+        "displayName": "Spruce Deep",
+        "canonical": "#142a20",
+        "tonalRamp": [
+          "#1e2e27",
+          "#295642",
+          "#3a795c",
+          "#4a9b76",
+          "#64b590",
+          "#90cab0",
+          "#c1e1d3",
+          "#f0f5f2"
+        ]
+      },
+      "brick": {
+        "role": "secondary",
+        "displayName": "Brick Red",
+        "canonical": "#7b2f23",
+        "tonalRamp": [
+          "#331d19",
+          "#63261c",
+          "#8b3528",
+          "#b34433",
+          "#cc5e4c",
+          "#db8c80",
+          "#ebbfb8",
+          "#f7efee"
+        ]
+      },
+      "brick-deep": {
+        "role": "secondary",
+        "displayName": "Brick Deep",
+        "canonical": "#5e2119",
+        "tonalRamp": [
+          "#341c19",
+          "#65231b",
+          "#8d3125",
+          "#b54030",
+          "#cf594a",
+          "#dd897e",
+          "#ecbdb6",
+          "#f7efee"
+        ]
+      },
+      "enamel": {
+        "role": "neutral",
+        "displayName": "Enamel White",
+        "canonical": "#f1e9d8",
+        "tonalRamp": [
+          "#312a1b",
+          "#5e4b22",
+          "#83682f",
+          "#a9863d",
+          "#c2a056",
+          "#d4bb87",
+          "#e7d9bb",
+          "#f6f4ef"
+        ]
+      },
+      "enamel-dim": {
+        "role": "neutral",
+        "displayName": "Enamel Dim",
+        "canonical": "#c9c3b0",
+        "tonalRamp": [
+          "#2b2822",
+          "#4c4634",
+          "#6a6248",
+          "#887e5d",
+          "#a29777",
+          "#bdb59e",
+          "#dad6c8",
+          "#f4f3f1"
+        ]
+      },
+      "shade": {
+        "role": "secondary",
+        "displayName": "Shade Red",
+        "canonical": "#8f3a27",
+        "tonalRamp": [
+          "#331e19",
+          "#64291b",
+          "#8c3926",
+          "#b44931",
+          "#ce634b",
+          "#dc907f",
+          "#ebc0b7",
+          "#f7efee"
+        ]
+      },
+      "sign": {
+        "role": "primary",
+        "displayName": "Sign Yellow",
+        "canonical": "#f4c430",
+        "tonalRamp": [
+          "#3b3112",
+          "#795d06",
+          "#a98209",
+          "#daa70c",
+          "#f3c125",
+          "#f7d364",
+          "#fae6a8",
+          "#f9f6eb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#18140f",
+        "tonalRamp": [
+          "#2c2721",
+          "#4e4131",
+          "#6e5c45",
+          "#8d7658",
+          "#a78f72",
+          "#c0af9b",
+          "#dcd2c7",
+          "#f4f2f0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The single hero word at wall scale; uppercase with a Shade Red drop shade."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings, uppercase with a drop shade matched to the ground."
+      },
+      "lettered-list": {
+        "displayName": "Lettered List",
+        "purpose": "Town names and other lettered runs."
+      },
+      "script": {
+        "displayName": "Script",
+        "purpose": "The painter's hand: words inside a headline sentence or a signature. Never an eyebrow."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Step headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading text."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero lede and owner paragraphs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Captions, footer, slider hint."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lettering-shade",
+        "value": ".045em .045em 0 var(--shade)",
+        "purpose": "text-shadow on block lettering over spruce (.045em to .06em); Brick Deep on brick panels. Part of the paint, never blurred."
+      },
+      {
+        "name": "button-rest",
+        "value": "0 6px 16px rgb(0 0 0 / .32)",
+        "purpose": "Call buttons at rest."
+      },
+      {
+        "name": "button-hover",
+        "value": "0 10px 22px rgb(0 0 0 / .36)",
+        "purpose": "Call button hover, with translateY(-2px)."
+      },
+      {
+        "name": "button-press",
+        "value": "0 3px 8px rgb(0 0 0 / .3)",
+        "purpose": "Call button active, with translateY(1px)."
+      },
+      {
+        "name": "frame",
+        "value": "0 18px 40px rgb(0 0 0 / .35)",
+        "purpose": "Photo frames hanging on the wall."
+      },
+      {
+        "name": "knob",
+        "value": "0 4px 14px rgb(0 0 0 / .3)",
+        "purpose": "Compare-slider knob."
+      },
+      {
+        "name": "divider-edge",
+        "value": "0 0 0 1px rgb(0 0 0 / .18)",
+        "purpose": "Hairline edge on the compare divider line."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-lift",
+        "value": "transform .15s ease-out, box-shadow .15s ease-out",
+        "purpose": "Call button hover and press."
+      },
+      {
+        "name": "paint-wipe",
+        "value": "1400ms, ease 1 - 2^(-10t), once at 45% visibility",
+        "purpose": "The signature motion: the after-photo wipes in like fresh paint on the hero compare. Skipped under prefers-reduced-motion; cancelled on first drag."
+      },
+      {
+        "name": "scroll",
+        "value": "scroll-behavior: smooth",
+        "purpose": "In-page anchor jumps."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "560px"
+      }
+    ],
+    "photoTreatment": "Before/after pairs from one viewpoint, landscape 3:2, object-fit cover, shown in a compare slider inside a brick or spruce-deep painted frame with an enamel pinstripe. Uppercase Before/After tags; a white 'Sample photo' tag stays on any non-job photo. Current files are stock samples, not brand content."
+  },
+  "components": [
+    {
+      "name": "Call Button",
+      "kind": "button",
+      "refersTo": "button-call",
+      "description": "The one yellow call-out; links only to tel: or sms:.",
+      "html": "<div class=\"ds-wall\"><a class=\"ds-btn-call\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"/></svg>Call or text for a quote</a></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-btn-call{display:inline-flex;align-items:center;gap:.6rem;background:var(--sign);color:var(--ink);font:700 1rem/1 var(--body);text-decoration:none;padding:.9rem 1.25rem;border-radius:2px;box-shadow:0 6px 16px rgb(0 0 0 / .32);transition:transform .15s ease-out,box-shadow .15s ease-out} .ds-btn-call:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgb(0 0 0 / .36)} .ds-btn-call:active{transform:translateY(1px);box-shadow:0 3px 8px rgb(0 0 0 / .3)} .ds-btn-call:focus-visible{outline:3px solid var(--sign);outline-offset:3px} .ds-btn-call svg{width:1.1rem;height:1.1rem;flex:none}"
+    },
+    {
+      "name": "Bar Call Button",
+      "kind": "button",
+      "refersTo": "button-call-bar",
+      "description": "Compact call button in the sticky top bar.",
+      "html": "<div class=\"ds-wall\" style=\"background:var(--spruce-deep)\"><a class=\"ds-btn-call ds-btn-call--bar\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"/></svg>(406) 555-0142</a></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-btn-call{display:inline-flex;align-items:center;gap:.6rem;background:var(--sign);color:var(--ink);font:700 1rem/1 var(--body);text-decoration:none;padding:.9rem 1.25rem;border-radius:2px;box-shadow:0 6px 16px rgb(0 0 0 / .32);transition:transform .15s ease-out,box-shadow .15s ease-out} .ds-btn-call:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgb(0 0 0 / .36)} .ds-btn-call:active{transform:translateY(1px);box-shadow:0 3px 8px rgb(0 0 0 / .3)} .ds-btn-call:focus-visible{outline:3px solid var(--sign);outline-offset:3px} .ds-btn-call svg{width:1.1rem;height:1.1rem;flex:none} .ds-btn-call--bar{padding:.65rem 1rem;font-size:.9375rem;white-space:nowrap}"
+    },
+    {
+      "name": "Quiet Link",
+      "kind": "custom",
+      "refersTo": "link-quiet",
+      "description": "Secondary action beside a call button; turns yellow on hover.",
+      "html": "<div class=\"ds-wall\"><a class=\"ds-link-quiet\" href=\"#\">Text photos of your kitchen</a></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-link-quiet{color:var(--enamel);font-weight:600;text-underline-offset:.2em} .ds-link-quiet:hover{color:var(--sign)} .ds-link-quiet:focus-visible{outline:3px solid var(--sign);outline-offset:3px} .ds-link-quiet:active{color:var(--enamel-dim)}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "Sticky spruce-deep bar with the lettered name and a call button.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-name\" href=\"#\">Montana <span>Cabinet</span> Painting Team</a><a class=\"ds-btn-call ds-btn-call--bar\" href=\"#\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z\"/></svg>Call or text</a></header>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-btn-call{display:inline-flex;align-items:center;gap:.6rem;background:var(--sign);color:var(--ink);font:700 1rem/1 var(--body);text-decoration:none;padding:.9rem 1.25rem;border-radius:2px;box-shadow:0 6px 16px rgb(0 0 0 / .32);transition:transform .15s ease-out,box-shadow .15s ease-out} .ds-btn-call:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgb(0 0 0 / .36)} .ds-btn-call:active{transform:translateY(1px);box-shadow:0 3px 8px rgb(0 0 0 / .3)} .ds-btn-call:focus-visible{outline:3px solid var(--sign);outline-offset:3px} .ds-btn-call svg{width:1.1rem;height:1.1rem;flex:none} .ds-btn-call--bar{padding:.65rem 1rem;font-size:.9375rem} .ds-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.25rem;background:var(--spruce-deep);color:var(--enamel);border-bottom:2px solid var(--brick)} .ds-name{font:400 1.15rem/1 var(--block);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:inherit} .ds-name span{color:var(--enamel-dim)} .ds-name:hover{color:var(--enamel-dim)} .ds-name:focus-visible{outline:3px solid var(--sign);outline-offset:3px}"
+    },
+    {
+      "name": "Lettered Heading",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Section heading lettered in enamel with a hard Shade Red drop shade.",
+      "html": "<div class=\"ds-wall\"><h2 class=\"ds-h2\">Kitchens we've painted</h2><p class=\"ds-sub\">Same cabinets, same layout, a whole new kitchen.</p></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-h2{margin:0 0 .35em;font:400 clamp(2.6rem,6vw,4.75rem)/.92 var(--block);text-transform:uppercase;color:var(--enamel);text-shadow:.05em .05em 0 var(--shade);text-wrap:balance} .ds-sub{margin:0;color:var(--enamel-dim);font-size:1.125rem;max-width:40rem}"
+    },
+    {
+      "name": "Hero Sign Lettering",
+      "kind": "custom",
+      "refersTo": "display",
+      "description": "Script inside the headline sentence over the wall-scale block word.",
+      "html": "<div class=\"ds-wall\"><span class=\"ds-we\">We paint</span><h1 class=\"ds-h1\">Cabinets</h1><p class=\"ds-only\">it's our specialty</p></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-we{display:block;font:400 clamp(2.4rem,5vw,4rem)/1 var(--script);margin:0 0 -.15em .1em;transform:rotate(-4deg);transform-origin:left bottom} .ds-h1{margin:0;font:400 clamp(4.5rem,12.5vw,10.5rem)/.86 var(--block);letter-spacing:-.01em;text-transform:uppercase;text-shadow:.045em .045em 0 var(--shade)} .ds-only{display:flex;align-items:center;gap:.8rem;margin:.6rem 0 0;font:400 clamp(1.6rem,3.2vw,2.5rem)/1 var(--script)} .ds-only::before,.ds-only::after{content:\"\";height:2px;flex:1;background:var(--enamel-dim);max-width:5rem} .ds-only::before{max-width:2.2rem}"
+    },
+    {
+      "name": "Photo Frame with Compare",
+      "kind": "card",
+      "refersTo": "photo-frame",
+      "description": "Brick painted frame with an enamel pinstripe holding a before/after compare (photo replaced by flat swatches here).",
+      "html": "<div class=\"ds-wall\"><figure class=\"ds-job\"><div class=\"ds-frame\"><div class=\"ds-ba\"><span class=\"ds-before\"></span><span class=\"ds-after\"></span><span class=\"ds-line\"><button class=\"ds-knob\" aria-label=\"Compare before and after\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 6l-6 6 6 6M15 6l6 6-6 6\"/></svg></button></span><span class=\"ds-tag ds-tag-b\">Before</span><span class=\"ds-tag ds-tag-a\">After</span><span class=\"ds-sample\">Sample photo</span></div></div><figcaption><b>Kitchen · Town</b><span>Sample</span></figcaption></figure></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-job{margin:0;max-width:28rem} .ds-frame{position:relative;padding:12px;background:var(--brick);box-shadow:0 18px 40px rgb(0 0 0 / .35)} .ds-frame::before{content:\"\";position:absolute;inset:5px;border:1.5px solid rgb(241 233 216 / .55);pointer-events:none} .ds-ba{position:relative;z-index:1;aspect-ratio:3/2;overflow:hidden} .ds-before,.ds-after{position:absolute;inset:0} .ds-before{background:#b8b2a6} .ds-after{background:#e9e4da;clip-path:inset(0 0 0 50%)} .ds-line{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:var(--enamel);box-shadow:0 0 0 1px rgb(0 0 0 / .18);z-index:2} .ds-knob{position:absolute;top:50%;left:50%;width:3rem;height:3rem;translate:-50% -50%;border:0;border-radius:50%;background:var(--sign);color:var(--ink);display:grid;place-items:center;box-shadow:0 4px 14px rgb(0 0 0 / .3);cursor:ew-resize} .ds-knob svg{width:1.5rem;height:1.5rem} .ds-knob:hover{box-shadow:0 6px 18px rgb(0 0 0 / .36)} .ds-knob:active{box-shadow:0 2px 8px rgb(0 0 0 / .3)} .ds-knob:focus-visible{outline:3px solid var(--sign);outline-offset:3px} .ds-tag{position:absolute;bottom:.75rem;z-index:2;font:600 .8125rem/1 var(--body);letter-spacing:.08em;text-transform:uppercase;padding:.35rem .6rem;background:rgb(0 0 0 / .62);color:#fff} .ds-tag-b{left:.75rem} .ds-tag-a{right:.75rem} .ds-sample{position:absolute;top:.75rem;left:.75rem;z-index:2;font:700 .75rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;padding:.35rem .6rem;background:#fff;color:#111} .ds-job figcaption{display:flex;justify-content:space-between;gap:.75rem;margin-top:.55rem;font-size:.875rem;color:var(--enamel-dim)} .ds-job figcaption b{font-weight:600;color:var(--enamel)}"
+    },
+    {
+      "name": "Owner Panel",
+      "kind": "card",
+      "refersTo": "owner-panel",
+      "description": "Full-bleed brick painted sign with a pinstripe, lettered keys and a script signature.",
+      "html": "<section class=\"ds-owner\"><h2 class=\"ds-oh\">The owner is on every job</h2><ul class=\"ds-olist\"><li><b>Cabinets</b><span>The main focus of the business.</span></li><li><b>Local</b><span>Missoula and the Bitterroot.</span></li></ul><span class=\"ds-signed\">— the owner</span></section>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-owner{position:relative;background:var(--brick);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:2.5rem 2rem} .ds-owner::before{content:\"\";position:absolute;inset:14px;border:2px solid rgb(241 233 216 / .4);pointer-events:none} .ds-oh{margin:0 0 .35em;font:400 clamp(2.2rem,5vw,3.5rem)/.92 var(--block);text-transform:uppercase;text-shadow:.05em .05em 0 var(--brick-deep)} .ds-olist{list-style:none;margin:0;padding:0;border-top:2px solid rgb(241 233 216 / .35)} .ds-olist li{display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:baseline;padding:1.1rem 0;border-bottom:2px solid rgb(241 233 216 / .35)} .ds-olist b{font:400 1.5rem/1 var(--block);text-transform:uppercase;letter-spacing:.02em;text-shadow:.06em .06em 0 var(--brick-deep);min-width:6.5rem} .ds-signed{display:block;margin-top:1.5rem;font:400 clamp(2rem,4vw,3rem)/1 var(--script)}"
+    },
+    {
+      "name": "Numbered Steps",
+      "kind": "custom",
+      "refersTo": "title",
+      "description": "Complete numbered sequence with lettered numerals and dashed painted rules.",
+      "html": "<div class=\"ds-wall\"><ol class=\"ds-steps\"><li><div><h3>Walk-through and quote</h3><p>We look at your cabinets in person and give you a price.</p></div></li><li><div><h3>Protect the kitchen</h3><p>Counters, floors and appliances get covered.</p></div></li></ol></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-steps{list-style:none;margin:0;padding:0;counter-reset:s} .ds-steps li{counter-increment:s;display:grid;grid-template-columns:3.25rem 1fr;gap:1rem;padding:1.4rem 0;border-top:2px dashed rgb(241 233 216 / .28)} .ds-steps li::before{content:counter(s);font:400 2.6rem/1 var(--block);color:var(--enamel);text-shadow:.06em .06em 0 var(--shade)} .ds-steps h3{margin:0 0 .3rem;font:600 1.1875rem/1.3 var(--body)} .ds-steps p{margin:0;color:var(--enamel-dim)}"
+    },
+    {
+      "name": "Town List",
+      "kind": "chip",
+      "refersTo": "lettered-list",
+      "description": "Town names lettered in block caps, divided by brick dots.",
+      "html": "<div class=\"ds-wall\" style=\"background:var(--spruce-deep)\"><ul class=\"ds-towns\"><li>Missoula</li><li>Frenchtown</li><li>Polson</li><li>Hamilton</li></ul></div>",
+      "css": ":host{--spruce:#1d3a2c;--spruce-deep:#142a20;--brick:#7b2f23;--brick-deep:#5e2119;--enamel:#f1e9d8;--enamel-dim:#c9c3b0;--shade:#8f3a27;--sign:#f4c430;--ink:#18140f;--script:\"Yellowtail\",cursive;--block:\"Anton\",sans-serif;--body:\"Archivo\",system-ui,sans-serif} .ds-wall{background:var(--spruce);color:var(--enamel);font:400 1.0625rem/1.6 var(--body);padding:1.5rem} .ds-towns{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.2em .1em;font:400 clamp(1.7rem,4.2vw,3.25rem)/1.15 var(--block);text-transform:uppercase} .ds-towns li{display:inline-flex;align-items:center} .ds-towns li:not(:last-child)::after{content:\"\";width:.22em;height:.22em;margin:0 .38em;border-radius:50%;background:var(--brick);display:inline-block}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Painted Wall Sign",
+    "overview": "The site is a hand-lettered wall ad, the kind a sign painter once put on the side of a Missoula brick building: a local trade advertising itself in paint. The ground is flat spruce-green enamel; brick-red painted panels and pinstriped frames sit on it; off-white enamel block letters carry the headlines with a brick drop shade underneath. A brush script supplies the painter's own hand, and a plain sans carries anything meant to be read at length.\n\nThe lettering is clean enamel. The world reads as painted through color, block letterforms, drop shades, pinstripes and the paint-wipe reveal, not through simulated wear. It refuses the category default (white template, stock-kitchen hero, row of icon cards), and it equally refuses rustic props: no barnwood, antlers or log-cabin texture. The photographs of the work are the argument; every surface exists to frame them and to put a call or text one tap away.",
+    "keyCharacteristics": [
+      "Flat enamel colors, no gradients, no textures, no distress filters.",
+      "Block-letter headlines at wall scale with a hard brick drop shade.",
+      "Script only as the painter's hand: inside a headline sentence or as a signature.",
+      "One sign-yellow accent, spent only on the way to call or text.",
+      "Before/after photos in painted frames with a fine enamel pinstripe."
+    ],
+    "rules": [
+      {
+        "name": "The One Yellow Rule",
+        "body": "Sign Yellow marks the way to call or text and nothing else: call/text buttons, the phone number, the slider knob, focus and selection. If a yellow element does not lead to a phone call, a text or the compare control, it is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Matched Shade Rule",
+        "body": "A drop shade is always a darker red of the ground it sits on: Shade Red on spruce, Brick Deep on brick. Never black, never blurred.",
+        "section": "colors"
+      },
+      {
+        "name": "The Painter's Hand Rule",
+        "body": "Script appears only where a sign painter would sign or flourish: as words inside a headline sentence (\"We paint / CABINETS\") or as a signature (\"painted by the owner\", \"— the owner\"). It never sits above a section heading as a label.",
+        "section": "typography"
+      },
+      {
+        "name": "The Clean Enamel Rule",
+        "body": "Lettering is solid enamel with a hard drop shade. No procedural distress, grain, chipping or roughen filters on any text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft Object Rule",
+        "body": "Objects get soft, blurred ambient shadows; only paint gets a hard offset. A button never carries a hard offset lip.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** letter every heading in Anton uppercase Enamel White with a hard drop shade matched to its ground (Shade Red #8f3a27 on spruce, Brick Deep #5e2119 on brick).",
+      "**Do** keep Sign Yellow (#f4c430) for call/text buttons, the phone number, the slider knob, focus outlines and selection.",
+      "**Do** put every before/after photo inside a painted frame (brick or spruce deep) with an enamel pinstripe, shot 3:2 from one viewpoint.",
+      "**Do** keep the \"Sample photo\" tag on any photo that is not a real job.",
+      "**Do** use script only inside a headline sentence or as the owner's signature.",
+      "**Do** give buttons and frames soft blurred shadows (button rest 0 6px 16px rgb(0 0 0 / .32)).",
+      "**Do** keep a call or text action within one tap: the sticky bar's call button stays on every viewport."
+    ],
+    "donts": [
+      "**Don't** add procedural distress, grain, chipping or worn-paint filters to lettering.",
+      "**Don't** put a script eyebrow or kicker line above a section heading.",
+      "**Don't** give buttons a hard offset lip or any unblurred box shadow.",
+      "**Don't** use Sign Yellow for decoration, headings, borders or non-contact links' resting state.",
+      "**Don't** introduce gradients, photographic textures, barnwood, antlers or log-cabin motifs.",
+      "**Don't** lay work photos out as a row of equal cards; keep the unequal painted-panel wall.",
+      "**Don't** round frames or panels; the only radii are 2px on buttons and full circles on the knob and town dots."
+    ]
+  }
+}
